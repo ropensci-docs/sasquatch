@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "791d3a289750af18cd8de33a77643e1cd13cb1b5",
+    "author": "Ryan Zomorrodi <ryanzomorrodi@gmail.com>",
+    "time": "2026-12-31T20:42:49Z",
+    "files": 2,
+    "merge": false,
+    "message": "update comments\n"
+  },
+  "repo": "https://github.com/ropensci/sasquatch",
+  "pkg": "sasquatch",
+  "time": "2026-12-31T22:04:54Z"
+}
